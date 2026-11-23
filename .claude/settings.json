@@ -32,7 +32,8 @@
       "source": {
         "source": "github",
         "repo": "ng3rdstmadgke/praxis"
-      }
+      },
+      "autoUpdate": true
     }
   }
 }
